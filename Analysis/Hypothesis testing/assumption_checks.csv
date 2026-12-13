@@ -1,0 +1,13 @@
+Sample,Variable,Label,Shapiro_W_GroupA,Shapiro_p_GroupA,Shapiro_W_GroupB,Shapiro_p_GroupB,Normality_Met_Both,Levene_F,Levene_p,Equal_Var_Met
+Primary AA (N=72),Ad_Trustworthiness_Num,Consumer Trust (Primary Outcome),0.8585,0.00025,0.7856,1.1e-05,False,0.0059,0.939199,True
+Primary AA (N=72),Purchase_Intention_Num,Purchase Intention (Primary Outcome),0.8588,0.000254,0.8518,0.000253,False,0.0177,0.894416,True
+Primary AA (N=72),Recommend_Intention_Num,Recommendation Intention (Secondary),0.879,0.000811,0.868,0.000607,False,0.7667,0.38423,True
+Primary AA (N=72),Ad_Attractiveness_Num,Ad Attractiveness (Secondary),0.9063,0.004418,0.8754,0.000921,False,0.0068,0.93472,True
+Primary AA (N=72),Ad_Realism_Num,Ad Realism (Secondary),0.842,0.000103,0.871,0.000718,False,0.5294,0.469295,True
+Primary AA (N=72),Product_Clarity_Num,Product Clarity (Secondary),0.8762,0.000685,0.8656,0.000532,False,0.0513,0.821496,True
+Sensitivity All (N=78),Ad_Trustworthiness_Num,Consumer Trust (Primary Outcome),0.8535,0.000131,0.787,5e-06,False,0.0424,0.83739,True
+Sensitivity All (N=78),Purchase_Intention_Num,Purchase Intention (Primary Outcome),0.8487,0.000101,0.8514,0.000117,False,0.0318,0.859002,True
+Sensitivity All (N=78),Recommend_Intention_Num,Recommendation Intention (Secondary),0.8774,0.000528,0.8648,0.00025,False,1.2459,0.267853,True
+Sensitivity All (N=78),Ad_Attractiveness_Num,Ad Attractiveness (Secondary),0.9022,0.002546,0.8779,0.000543,False,0.2812,0.597429,True
+Sensitivity All (N=78),Ad_Realism_Num,Ad Realism (Secondary),0.8379,5.6e-05,0.8806,0.00064,False,0.1729,0.678717,True
+Sensitivity All (N=78),Product_Clarity_Num,Product Clarity (Secondary),0.8756,0.000474,0.864,0.000239,False,0.0187,0.891589,True

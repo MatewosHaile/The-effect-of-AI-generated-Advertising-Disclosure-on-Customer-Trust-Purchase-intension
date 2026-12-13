@@ -1,0 +1,22 @@
+Variable,Label,Group,N,Mean,SD,Median,IQR,Min,Max
+Ad_Trustworthiness_Num,Consumer Trust (Primary Outcome),Overall,72,3.1528,0.8666,3.0,1.25,1,5
+Ad_Trustworthiness_Num,Consumer Trust (Primary Outcome),Group A (No AI disclosure),37,3.4054,0.832,3.0,1.0,1,5
+Ad_Trustworthiness_Num,Consumer Trust (Primary Outcome),Group B (AI disclosure),35,2.8857,0.8321,3.0,2.0,2,4
+Purchase_Intention_Num,Purchase Intention (Primary Outcome),Overall,72,3.3472,0.9063,3.0,1.0,2,5
+Purchase_Intention_Num,Purchase Intention (Primary Outcome),Group A (No AI disclosure),37,3.6216,0.8929,4.0,1.0,2,5
+Purchase_Intention_Num,Purchase Intention (Primary Outcome),Group B (AI disclosure),35,3.0571,0.8382,3.0,2.0,2,5
+Recommend_Intention_Num,Recommendation Intention (Secondary),Overall,72,3.0833,0.9307,3.0,2.0,1,5
+Recommend_Intention_Num,Recommendation Intention (Secondary),Group A (No AI disclosure),37,3.3243,0.9444,3.0,1.0,2,5
+Recommend_Intention_Num,Recommendation Intention (Secondary),Group B (AI disclosure),35,2.8286,0.857,3.0,1.0,1,4
+Ad_Attractiveness_Num,Ad Attractiveness (Secondary),Overall,72,3.2222,0.9818,3.0,1.25,1,5
+Ad_Attractiveness_Num,Ad Attractiveness (Secondary),Group A (No AI disclosure),37,3.4054,0.9849,3.0,1.0,1,5
+Ad_Attractiveness_Num,Ad Attractiveness (Secondary),Group B (AI disclosure),35,3.0286,0.9544,3.0,2.0,1,5
+Ad_Realism_Num,Ad Realism (Secondary),Overall,72,2.6806,1.0185,3.0,1.25,1,5
+Ad_Realism_Num,Ad Realism (Secondary),Group A (No AI disclosure),37,2.8919,1.0484,3.0,2.0,1,4
+Ad_Realism_Num,Ad Realism (Secondary),Group B (AI disclosure),35,2.4571,0.95,2.0,1.0,1,5
+Product_Clarity_Num,Product Clarity (Secondary),Overall,72,3.4444,1.0194,4.0,1.0,1,5
+Product_Clarity_Num,Product Clarity (Secondary),Group A (No AI disclosure),37,3.4324,1.0419,4.0,1.0,1,5
+Product_Clarity_Num,Product Clarity (Secondary),Group B (AI disclosure),35,3.4571,1.01,4.0,1.0,2,5
+Social_Media_Ad_Freq_Num,Social Media Ad Frequency,Overall,72,4.0,0.7691,4.0,2.0,2,5
+Social_Media_Ad_Freq_Num,Social Media Ad Frequency,Group A (No AI disclosure),37,4.0541,0.8147,4.0,2.0,3,5
+Social_Media_Ad_Freq_Num,Social Media Ad Frequency,Group B (AI disclosure),35,3.9429,0.7253,4.0,0.0,2,5

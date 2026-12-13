@@ -1,9 +1,9 @@
 # Data Dictionary
 
 ## Source & Files
-- **Untouched Raw Exports:** `docs/non-disclosed` (Group A: No AI disclosure, 38 rows) and `docs/ai disclosed` (Group B: AI disclosure, 28 rows).
-- **Combined Raw Archive:** [original_responses.csv](file:///c:/IMPO/analysis/Data/Raw/original_responses.csv) and [original_responses.xlsx](file:///c:/IMPO/analysis/Data/Raw/original_responses.xlsx) (all 66 raw responses preserved verbatim with `Group` and `Source_File` tags).
-- **Cleaned Analytic Dataset:** [cleaned_data.csv](file:///c:/IMPO/analysis/Data/Cleaned/cleaned_data.csv) and [cleaned_data.xlsx](file:///c:/IMPO/analysis/Data/Cleaned/cleaned_data.xlsx) ($N = 60$ Addis Ababa residents: Group A $n = 36$, Group B $n = 24$). The Excel workbook also includes `All_Consented_N66`, `Removed_Rows_N6`, and `Cleaning_Log`.
+- **Original Raw Exports (Preserved in `Data/Raw/`):** Group A (`non-disclosed`, 39 rows) and Group B (`ai disclosed`, 39 rows).
+- **Combined Raw Archive:** [original_responses.csv](Raw/original_responses.csv) and [original_responses.xlsx](Raw/original_responses.xlsx) (all 78 raw responses preserved verbatim with `Group` and `Source_File` tags).
+- **Cleaned Analytic Dataset:** [cleaned_data.csv](Cleaned/cleaned_data.csv) and [cleaned_data.xlsx](Cleaned/cleaned_data.xlsx) ($N = 72$ Addis Ababa residents: Group A $n = 37$, Group B $n = 35$). The Excel workbook also includes `All_Consented_N78`, `Removed_Rows_N6`, and `Cleaning_Log`.
 
 ---
 
@@ -11,12 +11,12 @@
 
 | Column Name | Original Questionnaire Item | Scale / Allowed Values | Type | jamovi Measure | Group Scope |
 |---|---|---|---|---|---|
-| `Participant_ID` | Anonymized row ID assigned during cleaning | `A_01`–`A_38`, `B_01`–`B_28` | String | ID | Both |
+| `Participant_ID` | Anonymized row ID assigned during cleaning | `A_01`–`A_39`, `B_01`–`B_39` | String | ID | Both |
 | `Group` | Experimental condition (from source file) | `Group A (No AI disclosure)`, `Group B (AI disclosure)` | Categorical | Nominal | Both |
 | `Group_Code` | Numeric code for `Group` | `0` = Group A (No AI disclosure), `1` = Group B (AI disclosure) | Integer | Nominal | Both |
 | `Timestamp` | Google Forms submission timestamp | `YYYY/MM/DD HH:MM:SS AM/PM GMT+3` | String | Nominal | Both |
 | `Consent` | *Do you agree to volunteer to participate in this questionnaire.* | `Yes i do` (100% of responses) | Categorical | Nominal | Both |
-| `Lives_in_AA` | *Do you currently live in addis ababa* | `Yes` (included in $N=60$), `No` (excluded from $N=60$) | Categorical | Nominal | Both |
+| `Lives_in_AA` | *Do you currently live in addis ababa* | `Yes` (included in $N=72$), `No` (excluded from $N=72$) | Categorical | Nominal | Both |
 | `Gender` | *A gender of participant* | `Female`, `Male` | Categorical | Nominal | Both |
 | `Age_Group` | *What age group do you belong to* | `18-24 years old`, `24-30 years old` | Categorical | Ordinal | Both |
 | `Social_Media_Ad_Freq` | *How frequently do you encounter advertisements on social media?* | `Never`, `Rarely`, `Sometimes`, `Frequently`, `Very frequently` | Categorical | Ordinal | Both |
