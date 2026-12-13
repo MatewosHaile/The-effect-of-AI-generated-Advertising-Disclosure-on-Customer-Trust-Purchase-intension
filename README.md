@@ -79,14 +79,21 @@ Research-Assignment/
 │   └── Meeting Note.docx
 │
 ├── Pilot study/
-│
+│   ├── questionarie.docx
+│   ├── Report.docx
+│   └── Questionary(no ai disclosure)
+|   └── questionary.xlsx
 ├── Presentation/
 │
-├── Proposal/
+├── Proposal/Section 2 Research proposal.pdf
 │
 ├── References/
+│   ├── Grigsby
+│   ├── Kucinskas
+│   └── wang
+|   └── Williamson
 │
-├── Report/
+├── Report/ Final Group Report.docx
 │
 └── README.md
 ```
